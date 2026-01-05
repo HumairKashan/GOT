@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game of Thrones - Cast Videos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --got-gold: #C0A064;
+            --got-dark: #1A1A1A;
+            --got-red: #8B0000;
+            --got-light: #F5F5F5;
+        }
+
+        body {
+            background-color: var(--got-dark);
+            color: var(--got-light);
+            font-family: 'Trajan Pro', 'Times New Roman', serif;
+        }
+
+        .navbar {
+            background: linear-gradient(to right, rgba(26, 26, 26, 0.95), rgba(26, 26, 26, 0.8));
+            border-bottom: 2px solid var(--got-gold);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                        url('gg.png') center/cover no-repeat;
+            padding: 6rem 0;
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .hero h1 {
+            color: var(--got-gold);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            font-size: 3.5rem;
+        }
+
+        .house-section {
+            margin-bottom: 5rem;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            padding: 2rem;
+        }
+
+        .house-title {
+            color: var(--got-gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 2rem;
+            text-align: center;
+            border-bottom: 2px solid var(--got-gold);
+            padding-bottom: 1rem;
+        }
+
+        .video-card {
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid var(--got-gold);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            transition: transform 0.3s ease;
+        }
+
+        .video-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(192, 160, 100, 0.3);
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            margin-bottom: 1rem;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 2px solid var(--got-gold);
+            border-radius: 4px;
+        }
+
+        .actor-name {
+            color: var(--got-gold);
+            font-size: 1.5rem;
+            margin: 1rem 0 0.5rem;
+            text-align: center;
+        }
+
+        .character-name {
+            color: var(--got-light);
+            text-align: center;
+            font-style: italic;
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .house-section {
+                padding: 1rem;
+            }
+            .video-card {
+                margin-bottom: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="container">
+            <h1>Game of Thrones: The Cast Remembers</h1>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- House Targaryen -->
+        <div class="house-section">
+            <h2 class="house-title">House Targaryen</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6 col-lg-4">
+                    <div class="video-card">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/vJFLi8BPe9Y?si=O40N9x4uMZzZl4TA" title="Emilia Clarke Interview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <h2 class="actor-name">Emilia Clarke</h2>
+                        <p class="character-name">Daenerys Targaryen</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- House Stark -->
+        <div class="house-section">
+            <h2 class="house-title">House Stark</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="video-card">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/vkgy8X3Vw68?si=8TXHKpcWbIRk1UXF" title="Kit Harington Interview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <h2 class="actor-name">Kit Harington</h2>
+                        <p class="character-name">Jon Snow</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="video-card">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/sAD-WM4m9N8?si=5k1NcRkVpBNqNs1S" title="Sophie Turner Interview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <h2 class="actor-name">Sophie Turner</h2>
+                        <p class="character-name">Sansa Stark</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="video-card">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/P8mgTJMqhHY?si=Z41tXwJ5s0_QlMZ8" title="Maisie Williams Interview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <h2 class="actor-name">Maisie Williams</h2>
+                        <p class="character-name">Arya Stark</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="video-card">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/KUigj26_axE?si=59025iURccxqXAaY" title="Isaac Hempstead Wright Interview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <h2 class="actor-name">Isaac Hempstead Wright</h2>
+                        <p class="character-name">Bran Stark</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- House Lannister -->
+        <div class="house-section">
+            <h2 class="house-title">House Lannister</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="video-card">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/x_RgcV-ljGI?si=N1CZ8TOAV4vMU2Xp" title="Peter Dinklage Interview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <h2 class="actor-name">Peter Dinklage</h2>
+                        <p class="character-name">Tyrion Lannister</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="video-card">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/-cVrYZZ5pKM?si=_QS3MhVkrEOIf_-n" title="Lena Headey Interview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <h2 class="actor-name">Lena Headey</h2>
+                        <p class="character-name">Cersei Lannister</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="video-card">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/vymHe0KSsC8?si=1OqrhmKjS1OXbH3U" title="Nikolaj Coster-Waldau Interview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <h2 class="actor-name">Nikolaj Coster-Waldau</h2>
+                        <p class="character-name">Jaime Lannister</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="video-card">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/VmE2go6cKw0?si=IXLGfherxH2GLATH" title="Charles Dance Interview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <h2 class="actor-name">Charles Dance</h2>
+                        <p class="character-name">Tywin Lannister</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Notable Characters -->
+        <div class="house-section">
+            <h2 class="house-title">Notable Characters</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="video-card">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/gQvtycrQykY?si=Ll51irKAaV05Evtz" title="Rory McCann Interview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <h2 class="actor-name">Rory McCann</h2>
+                        <p class="character-name">The Hound</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="video-card">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/Hrj5SQ5Zc9c?si=_P1OivrBx-m5BXTi" title="Iain Glenn Interview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <h2 class="actor-name">Iain Glenn</h2>
+                        <p class="character-name">Jorah Mormont</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="video-card">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/RNqRT33BhyI?si=rGIHJgA4C4c_ll_T" title="John Bradley Interview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <h2 class="actor-name">John Bradley</h2>
+                        <p class="character-name">Samwell Tarly</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

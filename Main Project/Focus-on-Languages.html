@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game of Thrones Languages</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --got-gold: #C0A064;
+            --got-dark: #1A1A1A;
+            --got-red: #8B0000;
+            --got-light: #F5F5F5;
+        }
+
+        body {
+            background-color: var(--got-dark);
+            color: var(--got-light);
+            font-family: 'Trajan Pro', 'Times New Roman', serif;
+        }
+
+        .navbar {
+            background: linear-gradient(to right, rgba(26, 26, 26, 0.95), rgba(26, 26, 26, 0.8));
+            border-bottom: 2px solid var(--got-gold);
+        }
+
+        .navbar-brand img {
+            max-height: 60px;
+            transition: transform 0.3s;
+        }
+
+        .navbar-brand img:hover {
+            transform: scale(1.1);
+        }
+
+        .nav-link {
+            color: var(--got-gold) !important;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--got-gold);
+            transition: width 0.3s;
+        }
+
+        .nav-link:hover:after {
+            width: 100%;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                        url('/api/placeholder/1920/400') center/cover no-repeat;
+            padding: 4rem 0;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .hero h1 {
+            color: var(--got-gold);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            font-size: 3.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .card {
+            margin-bottom: 2rem;
+            border: 1px solid var(--got-gold);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+            background-color: rgba(26, 26, 26, 0.8);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-header {
+            background-color: var(--got-red);
+            color: var(--got-light);
+            border: none;
+        }
+
+        .card-body {
+            color: var(--got-light);
+        }
+
+        .bg-success {
+            background-color: #27ae60 !important;
+        }
+
+        .alert {
+            border: none;
+            border-radius: 4px;
+            background-color: rgba(26, 26, 26, 0.8);
+            border: 1px solid var(--got-gold);
+        }
+
+        .alert-info {
+            color: var(--got-light);
+        }
+
+        .alert-warning {
+            color: var(--got-gold);
+        }
+
+        .section-title {
+            position: relative;
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+            color: var(--got-gold);
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100px;
+            height: 3px;
+            background-color: var(--got-gold);
+        }
+
+        footer {
+            background-color: rgba(0, 0, 0, 0.9);
+            border-top: 2px solid var(--got-gold);
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .navbar-nav {
+                background: rgba(26, 26, 26, 0.95);
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="Index.html">
+                <img src="got-black.png" alt="Game Of Thrones" class="logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="navbarNav" class="collapse navbar-collapse">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="Mythology-and-lore.html">The Forgotten Histories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="books-vs-show.html">A Tale of Two Thrones</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Fan-theories-and-Alternate-Endings.html">Whispers in the Shadows</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Focus-on-Languages.html">Voices of the Seven Kingdoms</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="author.html">Behind the Throne: George R.R. Martin</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="container">
+            <h1>Tongues of the Realm</h1>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container py-5">
+        <!-- Introduction -->
+        <div class="card mb-5">
+            <div class="card-body">
+                <p>In the books, language distinctions are an integral part of the storytelling. Characters' fluency (or lack thereof) in various tongues often reveals their backgrounds, allegiances, and adaptability. In the show, while languages are used in important scenes, the complexity and depth of the linguistic focus are somewhat simplified for a more accessible narrative. However, the show's production did hire linguists to develop fully functioning languages for major cultures, like High Valyrian and Dothraki.</p>
+            </div>
+        </div>
+
+        <!-- Major Languages Section -->
+        <section class="mb-5">
+            <h2 class="section-title">Major Languages</h2>
+            
+            <!-- Common Tongue -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">1. Common Tongue (The Language of Westeros)</h3>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h4 class="h6">In the Books:</h4>
+                            <p>The Common Tongue is the most widely spoken language across Westeros, similar to the role of English in our world. It's used by the majority of the population, from noble houses to peasants. However, in more isolated regions, especially beyond the Wall and in remote parts of Essos, local languages or older dialects are still spoken.</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h4 class="h6">In the Show:</h4>
+                            <p>The Common Tongue is the primary language spoken by most characters in the show. The complexities of dialects and regional variations are not emphasized as much, and characters from different backgrounds often speak without notable linguistic differences.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- High Valyrian -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">2. High Valyrian</h3>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h4 class="h6">In the Books:</h4>
+                            <p>High Valyrian is an ancient, prestigious language that was once spoken by the rulers of the Valyrian Freehold. After the Doom of Valyria, it became a classical language, much like Latin in medieval Europe.</p>
+                            <div class="alert alert-info">
+                                <strong>Valyrian Dialects:</strong> Low Valyrian, a collection of dialects spoken in Slaver's Bay and various Free Cities, evolved from High Valyrian. Characters like Missandei demonstrate fluency in these dialects.
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <h4 class="h6">In the Show:</h4>
+                            <p>High Valyrian plays a crucial role in Daenerys' storyline. The creators of the show developed a full grammar and vocabulary for the language, making Daenerys' speeches and commands in Valyrian memorable moments. Emilia Clarke, who played Daenerys, became known for her iconic use of Valyrian phrases like "Dracarys" (dragonfire).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dothraki -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">3. Dothraki</h3>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h4 class="h6">In the Books:</h4>
+                            <p>The Dothraki are a nomadic warrior people, and their language reflects their culture. Their language is harsh, filled with guttural sounds, and focuses heavily on concepts related to horses, battle, and the natural world. The Dothraki do not have a written language, which symbolizes their oral traditions and the transient nature of their lives.</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h4 class="h6">In the Show:</h4>
+                            <p>Like Valyrian, the Dothraki language was fully developed by linguist David J. Peterson. Dothraki plays an essential part in Daenerys' early arc, as she marries Khal Drogo and must learn to communicate with the Dothraki.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- The Old Tongue -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">4. The Old Tongue</h3>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h4 class="h6">In the Books:</h4>
+                            <p>The Old Tongue is the language of the First Men, the ancient inhabitants of Westeros before the arrival of the Andals. It is still spoken by the Free Folk (wildlings) north of the Wall and reflects their ancient culture.</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h4 class="h6">In the Show:</h4>
+                            <p>The Old Tongue is rarely heard explicitly, though it's implied that the wildlings speak it among themselves. Most of the dialogue in the show is presented in the Common Tongue for simplicity.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Languages of Essos -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">5. The Languages of Essos</h3>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h4 class="h6">In the Books:</h4>
+                            <p>Essos is home to many different cultures and languages. The Free Cities speak different variations of Valyrian, while further east, regions like Qarth and Yi Ti have their own distinct languages and cultures.</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h4 class="h6">In the Show:</h4>
+                            <p>While the languages of Essos are mentioned, the show simplifies the communication between characters. The show focuses more on the visual and political differences between Essos and Westeros than on linguistic distinctions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skroth -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">6. Skroth (The Language of the White Walkers)</h3>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h4 class="h6">In the Books:</h4>
+                            <p>The White Walkers, known as the Others in the books, are described as speaking a language that sounds like the cracking of ice. This eerie, inhuman language emphasizes their connection to the cold and otherworldly nature.</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h4 class="h6">In the Show:</h4>
+                            <p>The language of the White Walkers isn't explored in-depth. Their communication is left mostly to visual and auditory cues, like the sound of wind or ice cracking, rather than actual dialogue.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Themes and Symbolism -->
+        <section class="mb-5">
+            <h2 class="section-title">Themes and Symbolism in Language</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header bg-success text-white">
+                            <h3 class="h5 mb-0">Power and Heritage</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Languages in Game of Thrones are often symbols of power and cultural heritage. High Valyrian is associated with the ruling class and the Targaryen dynasty. Characters who can speak Valyrian show their connection to this ancient power.</p>
+                            </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header bg-success text-white">
+                            <h3 class="h5 mb-0">Cultural Identity and Alienation</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Characters' fluency in different languages often reflects their cultural identity. Daenerys' growing comfort with Valyrian and Dothraki symbolizes her evolution as a leader in Essos.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header bg-success text-white">
+                            <h3 class="h5 mb-0">Language as a Barrier</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Language barriers frequently create tension and misunderstanding. Daenerys' initial struggle with Dothraki represents her vulnerability, while her mastery of it symbolizes her growing power.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header bg-success text-white">
+                            <h3 class="h5 mb-0">Orality vs. Literacy</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>The Dothraki's lack of written language contrasts with the scholarly culture of the Maesters in Westeros, highlighting themes of civilization versus barbarism.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Section -->
+        <section class="mb-5">
+            <h2 class="section-title">Impact on the Show's Production</h2>
+            <div class="card">
+                <div class="card-body">
+                    <p>One of the most notable achievements of the show was the creation of functional languages. HBO hired David J. Peterson, a linguist, to develop full-fledged languages for the Dothraki and Valyrian tongues.</p>
+                    
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <div class="alert alert-warning">
+                                <strong>Dothraki:</strong> By the end of the series, Peterson had developed over 3,000 words in Dothraki, which allowed the show to maintain a level of linguistic realism in Daenerys' storyline.
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="alert alert-warning">
+                                <strong>High Valyrian:</strong> Peterson also developed High Valyrian, with different dialects spoken in regions like Astapor, Meereen, and Volantis.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="alert alert-info mt-4">
+                        <h4 class="h6">Conclusion</h4>
+                        <p>The focus on languages in Game of Thrones and A Song of Ice and Fire adds layers of realism and depth to the fictional world. Languages not only signify power and identity but also create barriers and bridges between cultures, shaping the characters' journeys and the political dynamics of the story.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p class="mb-0">© 2023 Game of Thrones Languages. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

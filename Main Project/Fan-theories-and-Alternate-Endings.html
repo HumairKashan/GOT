@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../bootstrap-5.3.3-dist/js/bootstrap.min.js">
+    <title>Game of Thrones - Fan Theories</title>
+    <style>
+        :root {
+            --got-gold: #C0A064;
+            --got-dark: #1A1A1A;
+            --got-red: #8B0000;
+            --got-light: #F5F5F5;
+        }
+        
+        body {
+            background-color: var(--got-dark);
+            color: var(--got-light);
+            font-family: 'Trajan Pro', 'Times New Roman', serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container-fluid {
+            background: linear-gradient(to right, rgba(26, 26, 26, 0.95), rgba(26, 26, 26, 0.8));
+            border-bottom: 2px solid var(--got-gold);
+            padding: 1rem;
+        }
+
+        .logo {
+            max-height: 60px;
+            transition: transform 0.3s;
+        }
+
+        .logo:hover {
+            transform: scale(1.1);
+        }
+
+        .nav-link {
+            color: var(--got-gold) !important;
+            font-size: 1.1rem;
+            text-decoration: none;
+            margin: 0 1rem;
+            position: relative;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--got-gold);
+            transition: width 0.3s;
+        }
+
+        .nav-link:hover:after {
+            width: 100%;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        h1 {
+            color: var(--got-gold);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            text-align: center;
+            font-size: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            color: var(--got-gold);
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+
+        .card {
+            background: rgba(26, 26, 26, 0.8);
+            border: 1px solid var(--got-gold);
+            border-radius: 4px;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .card-header {
+            padding: 1rem;
+            border-bottom: 1px solid var(--got-gold);
+        }
+
+        .bg-primary {
+            background-color: var(--got-red) !important;
+        }
+
+        .bg-success {
+            background-color: var(--got-gold) !important;
+        }
+
+        .card-body {
+            padding: 1.5rem;
+            color: var(--got-light);
+        }
+
+        .h5 {
+            margin: 0;
+            color: var(--got-light);
+            font-size: 1.25rem;
+        }
+
+        .h6 {
+            color: var(--got-gold);
+            margin-top: 1rem;
+            font-size: 1.1rem;
+        }
+
+        section {
+            margin-bottom: 4rem;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        li:before {
+            content: "•";
+            color: var(--got-gold);
+            position: absolute;
+            left: 0;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            .nav-link {
+                display: block;
+                margin: 0.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="container-fluid">
+        <a href="Index.html" class="navbar-brand">
+            <img src="got-black.png" alt="Game Of Thrones" class="logo">
+        </a>
+        <div id="navbarNav">
+            <a href="Mythology-and-lore.html" class="nav-link">The Forgotten Histories</a>
+            <a href="books-vs-show.html" class="nav-link">A Tale of Two Thrones</a>
+            <a href="Fan-theories-and-Alternate-Endings.html" class="nav-link">Whispers in the Shadows</a>
+            <a href="Focus-on-Languages.html" class="nav-link">Voices of the Seven Kingdoms</a>
+            <a href="author.html" class="nav-link">Behind the Throne: George R.R. Martin</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Beyond the Throne: Fan Insights</h1>
+
+        <section>
+            <h2>Popular Fan Theories</h2>
+            
+            <div class="card">
+                <div class="card-header bg-primary">
+                    <h3 class="h5">1. Azor Ahai / The Prince That Was Promised</h3>
+                </div>
+                <div class="card-body">
+                    <p>One of the biggest mysteries in both the books and the show is the prophecy of Azor Ahai, a legendary figure who is destined to save the world from darkness.</p>
+                    
+                    <h4 class="h6">Theory:</h4>
+                    <p>Many fans theorized that either Jon Snow or Daenerys Targaryen would fulfill the role of Azor Ahai or the Prince/Princess That Was Promised.</p>
+                    <ul>
+                        <li>Jon Snow: Fans speculated that Jon would be Azor Ahai due to his Targaryen lineage and his resurrection by Melisandre.</li>
+                        <li>Daenerys Targaryen: Daenerys also seemed like a prime candidate, as she was "reborn" in fire and had visions involving a burning sword.</li>
+                    </ul>
+
+                    <h4 class="h6">Outcome:</h4>
+                    <p>In the show, neither Jon nor Daenerys is explicitly named as Azor Ahai, and the prophecy is largely abandoned. Arya Stark ultimately kills the Night King, leaving fans dissatisfied.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header bg-primary">
+                    <h3 class="h5">2. Bran the Night King</h3>
+                </div>
+                <div class="card-body">
+                    <h4 class="h6">Theory:</h4>
+                    <p>A popular theory during the show's run was that Bran Stark and the Night King were somehow connected, or that Bran might actually be the Night King. This stemmed from Bran's ability to time-travel and his connection to the mystical powers of Westeros.</p>
+                    <p>The idea was that Bran, while warging into the past, might have tried to stop the creation of the Night King and accidentally become him.</p>
+
+                    <h4 class="h6">Outcome:</h4>
+                    <p>The show did not follow this theory, and Bran and the Night King are portrayed as separate entities. The Night King's motivation remained unclear.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header bg-primary">
+                    <h3 class="h5">3. Cersei's Valonqar Prophecy</h3>
+                </div>
+                <div class="card-body">
+                    <h4 class="h6">Theory:</h4>
+                    <p>In the books, Cersei Lannister is given a prophecy that predicts her death at the hands of the "valonqar," meaning "little brother." Fans speculated that either Tyrion or Jaime Lannister would ultimately kill Cersei.</p>
+
+                    <h4 class="h6">Outcome:</h4>
+                    <p>In the show, the prophecy is not explicitly referenced, and Cersei dies in the collapse of the Red Keep with Jaime by her side.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header bg-primary">
+                    <h3 class="h5">4. R+L=J (Jon's Parentage)</h3>
+                </div>
+                <div class="card-body">
+                    <h4 class="h6">Theory:</h4>
+                    <p>One of the longest-standing fan theories was that Jon Snow was not Ned Stark's son but the child of Lyanna Stark and Rhaegar Targaryen.</p>
+
+                    <h4 class="h6">Outcome:</h4>
+                    <p>The show confirmed this theory in Season 6, revealing that Jon was indeed the son of Lyanna and Rhaegar, and his real name was Aegon Targaryen. However, many fans felt that the reveal was underutilized.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header bg-primary">
+                    <h3 class="h5">5. Varys' Secret Targaryen Plot</h3>
+                </div>
+                <div class="card-body">
+                    <h4 class="h6">Theory:</h4>
+                    <p>Another theory proposed that Varys was secretly working to restore the Targaryens to the throne all along, either by backing Daenerys or by revealing Aegon Targaryen.</p>
+
+                    <h4 class="h6">Outcome:</h4>
+                    <p>In the show, Varys supports Daenerys until her descent into tyranny, at which point he betrays her and is executed.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Alternate Endings</h2>
+            
+            <div class="card">
+                <div class="card-header bg-success">
+                    <h3 class="h5">1. The Long Night as the Ultimate Finale</h3>
+                </div>
+                <div class="card-body">
+                    <h4 class="h6">Fan Version:</h4>
+                    <p>Many fans felt that the Night King and the White Walkers should have been the ultimate threat, with the final conflict revolving around the survival of humanity against the dead.</p>
+
+                    <h4 class="h6">Criticism:</h4>
+                    <p>Many fans felt the Night King's death in Episode 3 of Season 8 was anticlimactic. An alternate version would have involved a more drawn-out battle with more stakes.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header bg-success">
+                    <h3 class="h5">2. Daenerys' Descent Into Madness Done Differently</h3>
+                </div>
+                <div class="card-body">
+                    <h4 class="h6">Fan Version:</h4>
+                    <p>In an alternate ending, Daenerys' arc would have been more gradual, with clearer signs of her internal struggle over the seasons.</p>
+
+                    <h4 class="h6">Criticism:</h4>
+                    <p>Fans felt that Daenerys' downfall was rushed, with little foreshadowing. In the books, her struggle with her darker impulses is more nuanced.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header bg-success">
+                    <h3 class="h5">3. Bran as King Doesn't Happen</h3>
+                </div>
+                <div class="card-body">
+                    <h4 class="h6">Fan Version:</h4>
+                    <p>An alternate ending would have seen someone like Jon Snow, Sansa Stark, or even Tyrion Lannister taking the throne instead of Bran.</p>
+
+                    <h4 class="h6">Criticism:</h4>
+                    <p>Many fans felt Bran's rise to the throne was unearned and that his arc had not been developed to prepare for such a conclusion.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header bg-success">
+                    <h3 class="h5">4. Aegon Targaryen and the Return of the Targaryen Dynasty</h3>
+                </div>
+                <div class="card-body">
+                    <h4 class="h6">Fan Version:</h4>
+                    <p>In this version, Jon Snow, after learning his true parentage, becomes a legitimate contender for the Iron Throne. Instead of returning to the North, Jon would embrace his Targaryen heritage.</p>
+
+                    <h4 class="h6">Criticism:</h4>
+                    <p>Many fans were disappointed that Jon's Targaryen lineage ended up being a plot point with little consequence.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header bg-success">
+                    <h3 class="h5">5. The Iron Throne is Destroyed, But Power is Decentralized</h3>
+                </div>
+                <div class="card-body">
+                    <h4 class="h6">Fan Version:</h4>
+                    <p>In an alternate ending, the Iron Throne is destroyed, but instead of crowning a new king or queen, Westeros is divided into independent kingdoms.</p>
+                    <p>In this version, Sansa remains Queen in the North, Dorne becomes independent, and the other regions follow suit. There would be no single ruler, ending the cycle of bloodshed over the Iron Throne and returning Westeros to its original state.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

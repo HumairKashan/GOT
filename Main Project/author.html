@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>George R.R. Martin - The Mind of the Master</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --got-gold: #C0A064;
+            --got-dark: #1A1A1A;
+            --got-red: #8B0000;
+            --got-light: #F5F5F5;
+        }
+
+        body {
+            background-color: var(--got-dark);
+            color: var(--got-light);
+            font-family: 'Trajan Pro', 'Times New Roman', serif;
+        }
+
+        /* Navigation */
+        .navbar {
+            background: linear-gradient(to right, rgba(26, 26, 26, 0.95), rgba(26, 26, 26, 0.8));
+            border-bottom: 2px solid var(--got-gold);
+        }
+
+        .navbar-brand img {
+            max-height: 60px;
+            transition: transform 0.3s;
+        }
+
+        .navbar-brand img:hover {
+            transform: scale(1.1);
+        }
+
+        .nav-link {
+            color: var(--got-gold) !important;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--got-gold);
+            transition: width 0.3s;
+        }
+
+        .nav-link:hover:after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                        url('gg.png') center/cover no-repeat;
+            padding: 6rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: var(--got-gold);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            font-size: 3.5rem;
+            margin-bottom: 2rem;
+        }
+
+        /* Featured Sections */
+        .featured-section {
+            padding: 4rem 0;
+        }
+
+        .section-card {
+            background: rgba(26, 26, 26, 0.8);
+            border: 1px solid var(--got-gold);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            transition: transform 0.3s;
+            height: 100%;
+        }
+
+        .section-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .section-card h3 {
+            color: var(--got-gold);
+            margin-bottom: 1rem;
+        }
+
+        .section-card i {
+            color: var(--got-gold);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Timeline Items */
+        .timeline-item {
+            position: relative;
+            padding: 2rem;
+            margin: 2rem 0;
+            background: rgba(26, 26, 26, 0.8);
+            border-left: 4px solid var(--got-red);
+            border-radius: 4px;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .author-image {
+            width: 300px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin: 2rem auto;
+            display: block;
+        }
+
+        /* Footer */
+        footer {
+            background-color: rgba(0, 0, 0, 0.9);
+            border-top: 2px solid var(--got-gold);
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .navbar-nav {
+                background: rgba(26, 26, 26, 0.95);
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="Index.html">
+                <img src="got-black.png" alt="Game Of Thrones" class="logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="Mythology-and-lore.html">The Forgotten Histories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="books-vs-show.html">A Tale of Two Thrones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Fan-theories-and-Alternate-Endings.html">Whispers in the Shadows</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Focus-on-Languages.html">Voices of the Seven Kingdoms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="author.html">Behind the Throne</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>The Mind of the Master</h1>
+            <p class="lead">Exploring the life and works of George R.R. Martin</p>
+        </div>
+    </section>
+
+    <!-- About the Author Section -->
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <h2 class="text-center mb-4">About the Author</h2>
+                <p class="lead">George R.R. Martin, the creator of <em>A Song of Ice and Fire</em>, is one of the most influential fantasy writers of the modern era. His complex storytelling, deep character development, and the expansive world of Westeros have captivated millions.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="ggg.png" alt="George R.R. Martin" class="author-image">
+            </div>
+        </div>
+    </div>
+
+    <!-- Featured Section -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="text-center mb-4">George R.R. Martin's Background</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="section-card text-center">
+                        <h3>Personal Information</h3>
+                        <ul class="list-unstyled">
+                            <li><strong>Full Name:</strong> George Raymond Richard Martin</li>
+                            <li><strong>Date of Birth:</strong> September 20, 1948</li>
+                            <li><strong>Place of Birth:</strong> Bayonne, New Jersey, USA</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="section-card text-center">
+                        <h3>Early Life</h3>
+                        <p>Martin grew up in a working-class family. His father was a longshoreman, and his mother was a homemaker. From a young age, Martin developed a love for storytelling, creating and selling stories to entertain his friends.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="section-card text-center">
+                        <h3>Education</h3>
+                        <p>He earned a B.S. in Journalism in 1970 and a master's degree in 1971 from Northwestern University. While his initial focus was journalism, his passion for speculative fiction led him down a different path.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <div class="container">
+        <div class="timeline-item">
+            <h2>Early Writing Career</h2>
+            <p>Martin's career began with short stories in science fiction, fantasy, and horror. His first published work was "The Hero" in <em>Galaxy Magazine</em> (1971). Notable works include:</p>
+            <ul>
+                <li><strong>"Nightflyers" (1980):</strong> A science fiction horror novella adapted into a movie and TV series.</li>
+                <li><strong>"Sandkings" (1979):</strong> A Hugo and Nebula Award-winning novelette.</li>
+            </ul>
+        </div>
+
+        <div class="timeline-item">
+            <h2>Hollywood and Television Career</h2>
+            <p>Martin spent part of his career in Hollywood as a TV writer and producer. Notable works include:</p>
+            <ul>
+                <li><strong>"The Twilight Zone" (1985-1989):</strong> Contributed several scripts.</li>
+                <li><strong>"Beauty and the Beast" (1987-1990):</strong> Served as a writer and producer.</li>
+            </ul>
+        </div>
+
+        <div class="timeline-item">
+            <h2>The Birth of A Song of Ice and Fire</h2>
+            <p>Major influences on his work include:</p>
+            <ul>
+                <li><strong>History:</strong> Heavily influenced by medieval European history, particularly the Wars of the Roses.</li>
+                <li><strong>J.R.R. Tolkien:</strong> Martin sought to subvert Tolkien's tropes by introducing moral ambiguity.</li>
+                <li><strong>Realism:</strong> Martin portrays war, politics, and human nature with brutal honesty.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- A Song of Ice and Fire Section -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="text-center mb-4">A Song of Ice and Fire: The Books</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="section-card">
+                        <h3 class="text-center">Published Books</h3>
+                        <ul class="list-unstyled text-center">
+                            <li>A Game of Thrones (1996)</li>
+                            <li>A Clash of Kings (1998)</li>
+                            <li>A Storm of Swords (2000)</li>
+                            <li>A Feast for Crows (2005)</li>
+                            <li>A Dance with Dragons (2011)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="section-card">
+                        <h3 class="text-center">Upcoming Books</h3>
+                        <ul class="list-unstyled text-center">
+                            <li>The Winds of Winter</li>
+                            <li>A Dream of Spring</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legacy and Impact Section -->
+    <div class="container">
+        <section class="text-center">
+            <h2 class="mb-4">Legacy and Impact</h2>
+            <p>Martin's influence on modern fantasy is profound. He introduced grittier realism, morally complex characters, and unpredictable narratives. His work inspired a new generation of fantasy writers.</p>
+            <p><strong>Cultural Impact:</strong> The success of <em>Game of Thrones</em> made Martin's work even more widespread, influencing everything from fashion to political discussions.</p>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p>&copy; 2024 A Song of Ice and Fire Fanzine. All rights reserved.</p>
+            <p><small>"Winter is Coming"</small></p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

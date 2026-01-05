@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Tale of Two Thrones - Books vs. Show</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :root {
+            --got-gold: #C0A064;
+            --got-dark: #1A1A1A;
+            --got-red: #8B0000;
+            --got-light: #F5F5F5;
+            --font-size-base: 1.2rem;
+            --font-size-heading: 2.2rem;
+        }
+
+        body {
+            background-color: var(--got-dark);
+            color: var(--got-light);
+            font-family: 'Georgia', serif;
+            font-size: var(--font-size-base);
+        }
+
+        /* Navbar */
+        .navbar {
+            background: linear-gradient(to right, rgba(26, 26, 26, 0.95), rgba(26, 26, 26, 0.8));
+            border-bottom: 2px solid var(--got-gold);
+            font-size: 1.2rem;
+        }
+
+		h1 {
+            font-size: 3em;
+            color: #c5a572;
+            text-align: center;
+            padding: 40px 0 20px 0;
+            margin: 0;
+          }
+        .navbar-brand img {
+            max-height: 60px;
+            transition: transform 0.3s;
+        }
+
+        .nav-link {
+            color: var(--got-gold) !important;
+            font-size: 1.1rem;
+            position: relative;
+            transition: all 0.3s;
+        }
+
+        .nav-link:hover {
+            color: var(--got-light) !important;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('gg.png') center/cover no-repeat;
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: var(--got-gold);
+            font-size: var(--font-size-heading);
+            text-transform: uppercase;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Section Cards */
+        .section-card {
+            background: rgba(26, 26, 26, 0.8);
+            border: 1px solid var(--got-gold);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            transition: transform 0.3s;
+            color: var(--got-light);
+        }
+
+        .section-card h2 {
+            color: var(--got-gold);
+            font-size: var(--font-size-heading);
+        }
+
+        .section-card h3 {
+            color: var(--got-red);
+            font-size: 1.5rem;
+        }
+
+        .section-card h4 {
+            color: var(--got-gold);
+            font-size: 1.3rem;
+        }
+
+        .section-card:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Footer */
+        footer {
+            background-color: rgba(0, 0, 0, 0.9);
+            border-top: 2px solid var(--got-gold);
+            padding: 2rem 0;
+            text-align: center;
+            font-size: 1rem;
+        }
+
+        /* Responsive Typography */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="Index.html">
+                <img src="got-black.png" alt="Game Of Thrones" class="logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="Mythology-and-lore.html">The Forgotten Histories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="books-vs-show.html">A Tale of Two Thrones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Fan-theories-and-Alternate-Endings.html">Whispers in the Shadows</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Focus-on-Languages.html">Voices of the Seven Kingdoms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="author.html">Behind the Throne</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    </header>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>A Tale of Two Thrones</h1>
+            <p>Comparing the epic journey across the novels and the screen adaptation.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container py-5">
+        <!-- Section 1 -->
+        <div class="section-card">
+            <h2>1. The Scope and Depth of the World</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h3>Books</h3>
+                    <p>George R.R. Martin's books are far more expansive than the show, with extensive world-building, rich histories, and numerous characters. The series includes many minor characters, detailed backstories, and political subplots that were either condensed or left out of the show.</p>
+                </div>
+                <div class="col-md-6">
+                    <h3>Show</h3>
+                    <p>The show streamlined many elements for television. Due to time constraints, the show focuses on main characters and significant events, creating a more straightforward narrative.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="section-card">
+            <h2>2. The Pacing and Narrative Structure</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h3>Books</h3>
+                    <p>The pacing in the books is slower, with characters' journeys unfolding gradually. Martin emphasizes character thoughts and motivations, with complex and parallel storylines.</p>
+                </div>
+                <div class="col-md-6">
+                    <h3>Show</h3>
+                    <p>The series sped up events, especially in later seasons, where plotlines were condensed, and characters covered vast distances in no time, a shift criticized by fans.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="section-card">
+            <h2>3. Character Development and Arcs</h2>
+
+            <div class="mb-4">
+                <h3>Jon Snow</h3>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h4>Books</h4>
+                        <p>Jon Snow's parentage is hinted at but not confirmed. His death at the end of A Dance with Dragons is unresolved, leaving fans in suspense.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h4>Show</h4>
+                        <p>The show confirms Jon’s lineage in Season 6. His resurrection becomes pivotal, driving the fight against the Night King.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <h3>Daenerys Targaryen</h3>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h4>Books</h4>
+                        <p>Daenerys is still far from Westeros by the end of A Dance with Dragons. Her journey is more nuanced, with deeper exploration of her emotional struggles.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h4>Show</h4>
+                        <p>Daenerys quickly rises as a key figure, but her turn to tyranny was seen as rushed in the final season.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <h3>Tyrion Lannister</h3>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h4>Books</h4>
+                        <p>In the books, Tyrion's arc is darker. After killing his father, he falls into depression, feeling deep personal loss and betrayal.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h4>Show</h4>
+                        <p>His portrayal later focuses on loyalty to Daenerys, with strategic mistakes that deviate from his character's clever nature.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <h3>Lady Stoneheart</h3>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h4>Books</h4>
+                        <p>Catelyn Stark is resurrected as Lady Stoneheart, a vengeful figure leading the Brotherhood Without Banners.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h4>Show</h4>
+                        <p>Lady Stoneheart is omitted from the show, though the Brotherhood appears without her leadership.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 4: Characters Cut or Changed -->
+        <div class="section-card">
+            <h2>4. Characters Who Are Cut or Changed</h2>
+            <div class="mb-4">
+                <h3>Aegon Targaryen (Young Griff)</h3>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h4>Books</h4>
+                        <p>Introduced in A Dance with Dragons, Aegon seeks the throne, central to the books’ political intrigue.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h4>Show</h4>
+                        <p>This plotline is omitted, making Daenerys the sole Targaryen heir.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <h3>Victarion Greyjoy</h3>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h4>Books</h4>
+                        <p>Victarion, brother of Balon and Euron, travels to meet Daenerys, with a horn to control dragons.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h4>Show</h4>
+                        <p>Victarion is left out; the Greyjoy story is simplified, with Euron’s role increased.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <h3>Quentyn Martell</h3>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h4>Books</h4>
+                        <p>Quentyn, son of Doran Martell, seeks to marry Daenerys but dies trying to tame her dragons.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h4>Show</h4>
+                        <p>Quentyn is omitted, and Dorne’s role is minimized with a shortened plotline.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 5: Plot Points and Endings -->
+        <div class="section-card">
+            <h2>5. Plot Points and Endings</h2>
+
+            <div class="mb-4">
+                <h3>The Night King and the White Walkers</h3>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h4>Books</h4>
+                        <p>In the books, the Night King does not exist as a character. The White Walkers (Others) remain a mysterious threat, hinted at through prologues and Bran’s visions, leaving much about their motivations unknown.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h4>Show</h4>
+                        <p>The Night King is a central antagonist, leading the White Walkers and eventually defeated in Season 8 by Arya Stark. His backstory is partially explored, though his motivation remains unclear.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <h3>Cersei's Downfall</h3>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h4>Books</h4>
+                        <p>Cersei’s downfall is ongoing. After her Walk of Atonement, she awaits trial, with her control over King’s Landing slipping due to growing paranoia and instability.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h4>Show</h4>
+                        <p>In the show, Cersei becomes a primary antagonist. She ultimately perishes during the destruction of King’s Landing, a death many fans found anticlimactic and unsatisfying.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <h3>Bran's Storyline</h3>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h4>Books</h4>
+                        <p>Bran’s arc in the books is mystical, exploring Old Gods’ lore and greenseer abilities. He is training under the Three-Eyed Raven to understand his powers and their significance.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h4>Show</h4>
+                        <p>Bran becomes the Three-Eyed Raven and plays a crucial role in the final battles, eventually crowned king. However, the show does not delve deeply into the implications of his abilities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 6: Themes and Tones -->
+        <div class="section-card">
+            <h2>6. Themes and Tones</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Books</h4>
+                    <p>Martin's novels explore moral ambiguity, war’s impact, and historical cycles, often subverting fantasy tropes.</p>
+                </div>
+                <div class="col-md-6">
+                    <h4>Show</h4>
+                    <p>The show initially retains these themes but shifts to a more straightforward narrative in the final seasons.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Conclusion -->
+        <div class="section-card">
+            <h2>Conclusion</h2>
+            <p>The books and the show diverge greatly. While the show’s adaptation accelerated the story, it often lost the depth and nuance found in George R.R. Martin’s original works. The books continue to provide a richly detailed world, while the show condensed these elements to meet television's demands.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 A Song of Ice and Fire Fanzine. All rights reserved.</p>
+            <p><small>"Winter is Coming"</small></p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game of Thrones Languages</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --got-gold: #C0A064;
+            --got-dark: #1A1A1A;
+            --got-red: #8B0000;
+            --got-light: #F5F5F5;
+        }
+        body {
+            background-color: var(--got-dark);
+            color: var(--got-light);
+            font-family: 'Trajan Pro', 'Times New Roman', serif;
+        }
+        .navbar {
+            background: linear-gradient(to right, rgba(26, 26, 26, 0.95), rgba(26, 26, 26, 0.8));
+            border-bottom: 2px solid var(--got-gold);
+        }
+        .navbar-brand img {
+            max-height: 60px;
+            transition: transform 0.3s;
+        }
+        .navbar-brand img:hover {
+            transform: scale(1.1);
+        }
+        .nav-link {
+            color: var(--got-gold) !important;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            position: relative;
+        }
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--got-gold);
+            transition: width 0.3s;
+        }
+        .nav-link:hover:after {
+            width: 100%;
+        }
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                        url('/api/placeholder/1920/400') center/cover no-repeat;
+            padding: 4rem 0;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .hero h1 {
+            color: var(--got-gold);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            font-size: 3.5rem;
+            margin-bottom: 2rem;
+        }
+        .card {
+            margin-bottom: 2rem;
+            border: 1px solid var(--got-gold);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+            background-color: rgba(26, 26, 26, 0.8);
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card-header {
+            background-color: var(--got-red);
+            color: var(--got-light);
+            border: none;
+        }
+        .card-body {
+            color: var(--got-light);
+        }
+        .bg-success {
+            background-color: #27ae60 !important;
+        }
+        .alert {
+            border: none;
+            border-radius: 4px;
+            background-color: rgba(26, 26, 26, 0.8);
+            border: 1px solid var(--got-gold);
+        }
+        .alert-info {
+            color: var(--got-light);
+        }
+        .alert-warning {
+            color: var(--got-gold);
+        }
+        .section-title {
+            position: relative;
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+            color: var(--got-gold);
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100px;
+            height: 3px;
+            background-color: var(--got-gold);
+        }
+        footer {
+            background-color: rgba(0, 0, 0, 0.9);
+            border-top: 2px solid var(--got-gold);
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .navbar-nav {
+                background: rgba(26, 26, 26, 0.95);
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="Index.html">
+                <img src="got-black.png" alt="Game Of Thrones" class="logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="navbarNav" class="collapse navbar-collapse">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="Mythology-and-lore.html">The Forgotten Histories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="books-vs-show.html">A Tale of Two Thrones</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Fan-theories-and-Alternate-Endings.html">Whispers in the Shadows</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Focus-on-Languages.html">Voices of the Seven Kingdoms</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="author.html">Behind the Throne: George R.R. Martin</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="container">
+            <h1>Legends Of Ice and Fire</h1>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container py-5">
+        <!-- Timeline Section -->
+        <section class="mb-5">
+            <h2 class="section-title">Historical Ages</h2>
+
+            <!-- Dawn Age -->
+            <div class="card mb-4 timeline-item">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">The Dawn Age (ca. 12,000 BC - 8,000 BC)</h3>
+                </div>
+                <div class="card-body">
+                    <p>The Dawn Age is characterized by the first men invasion and the pact made with the Children of the Forest.</p>
+                    <div class="alert alert-info mt-2">
+                        <strong>The First Men Invasion:</strong> The First Men crossed the land bridge from Essos to Westeros and settled into the new realm (ca. 12,000 BC).
+                    </div>
+                    <div class="alert alert-info mt-2">
+                        <strong>The Pact:</strong> A significant agreement forged between the First Men and the Children of the Forest, establishing peace and mutual respect (ca. 10,000 BC).
+                    </div>
+                </div>
+            </div>
+
+            <!-- The Age of Heroes -->
+            <div class="card mb-4 timeline-item">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">The Age of Heroes (ca. 8,000 BC - 6,500 BC)</h3>
+                </div>
+                <div class="card-body">
+                    <p>This period features stories of legendary figures and is marked by the Long Night, a time of darkness and fear.</p>
+                    <div class="alert alert-info mt-2">
+                        <strong>The Long Night:</strong> A period when the White Walkers returned, plunging the world into an era of cold and darkness (ca. 8,000 BC).
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coming of the Andals -->
+            <div class="card mb-4 timeline-item">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">Coming of the Andals (ca. 6,500 BC - 5,000 BC)</h3>
+                </div>
+                <div class="card-body">
+                    <p>The Andals invaded Westeros, bringing their culture and language, which ultimately supplanted much of the old ways of the First Men.</p>
+                    <div class="alert alert-info mt-2">
+                        <strong>The Andals Invasion:</strong> The migration and conquest of the Andals led to significant cultural changes across the continent (ca. 6,000 BC).
+                    </div>
+                </div>
+            </div>
+
+            <!-- The Age of Valyria -->
+            <div class="card mb-4 timeline-item">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">The Age of Valyria (ca. 5,000 BC - 2,500 BC)</h3>
+                </div>
+                <div class="card-body">
+                    <p>This period marked the rise of the Valyrian Freehold, a powerful civilization that dominated Essos.</p>
+                    <div class="alert alert-info mt-2">
+                        <strong>Rise of the Valyrian Freehold:</strong> Valyria became the epicenter of culture and power, known for its dragons and advanced civilization (ca. 4,500 BC).
+                    </div>
+                </div>
+            </div>
+
+            <!-- Targaryen Dynasty -->
+            <div class="card mb-4 timeline-item">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">Targaryen Dynasty (ca. 2,500 BC - Present)</h3>
+                </div>
+                <div class="card-body">
+                    <p>The Targaryens came to power in Westeros, starting a new era of dragons and conflict.</p>
+                    <div class="alert alert-info mt-2">
+                        <strong>Aegon's Conquest (ca. 2,000 BC):</strong> Aegon Targaryen united the Seven Kingdoms under his rule with the help of his dragons.
+                    </div>
+                    <div class="alert alert-info mt-2">
+                        <strong>The Dance of the Dragons (129 - 131 AC):</strong> A brutal civil war for the Iron Throne that illustrated the destructive nature of power struggles within House Targaryen.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent History -->
+            <div class="card mb-4 timeline-item">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">Recent History (Robert's Rebellion to Present)</h3>
+                </div>
+                <div class="card-body">
+                    <p>This period includes conflicts that shaped the modern political landscape of Westeros.</p>
+                    <div class="alert alert-info mt-2">
+                        <strong>Robert's Rebellion (281 - 283 AC):</strong> A rebellion that led to the overthrow of the Targaryen dynasty and the establishment of House Baratheon as the ruling house.
+                    </div>
+                    <div class="alert alert-info mt-2">
+                        <strong>A Song of Ice and Fire (Present):</strong> The ongoing struggle for power involving multiple factions and the resurgence of ancient threats.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Geographical Regions Section -->
+        <section class="mb-5">
+            <h2 class="section-title">Geographical Regions</h2>
+            
+            <!-- Westeros -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">Westeros</h3>
+                </div>
+                <div class="card-body">
+                    <p>This is the western continent where much of the action takes place, divided into regions.</p>
+
+                    <!-- The North -->
+                    <div class="card mt-3">
+                        <div class="card-header">
+                            <h4 class="h6 mb-0">The North</h4>
+                        </div>
+                        <div class="card-body">
+                            <p>The North is the largest region of Westeros, known for its harsh winters, rugged terrain, and the ancient seat of House Stark at Winterfell. The Northmen are known for their resilience and loyalty, maintaining traditions of honor and justice.</p>
+                            <div class="alert alert-info mt-2">
+                                <strong>Notable Locations:</strong> Winterfell, The Wall, Castle Black, Deepwood Motte, and Bear Island.
+                            </div>
+                            <div class="alert alert-info mt-2">
+                                <strong>Key Features:</strong>
+                                <ul>
+                                    <li>Home of House Stark, known for their strong sense of honor.</li>
+                                    <li>The Wall is a massive ice structure defending against White Walkers.</li>
+                                    <li>The North’s culture is deeply rooted in ancient traditions.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- The Riverlands -->
+                    <div class="card mt-3">
+                        <div class="card-header">
+                            <h4 class="h6 mb-0">The Riverlands</h4>
+                        </div>
+                        <div class="card-body">
+                            <p>The Riverlands are known for their fertile land and numerous rivers, making them a crucial area for agriculture and trade. House Tully, seated at Riverrun, rules this region.</p>
+                            <div class="alert alert-info mt-2">
+                                <strong>Notable Locations:</strong> Riverrun, Harrenhal, and The Twins.
+                            </div>
+                            <div class="alert alert-info mt-2">
+                                <strong>Key Features:</strong>
+                                <ul>
+                                    <li>A fertile area known for its agriculture, especially rice and other grains.</li>
+                                    <li>The numerous rivers provide trade routes and strategic defenses.</li>
+                                    <li>House Tully’s motto embodies the importance of family and loyalty.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Essos -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">Essos</h3>
+                </div>
+                <div class="card-body">
+                    <p>Essos is a vast continent with diverse cultures, languages, and landscapes that play a significant role in the story. It is home to powerful city-states, nomadic tribes, and the remnants of the once-great Valyrian Freehold.</p>
+                    <div class="alert alert-info mt-2">
+                        <strong>Free Cities:</strong> Braavos, Pentos, Volantis, Lys, Myr, Tyrosh, and others.
+                    </div>
+                    <div class="alert alert-info mt-2">
+                        <strong>Key Features:</strong>
+                        <ul>
+                            <li>Each city has its own distinct culture and commerce, with Braavos known for its banking and trade.</li>
+                            <li>Rich in history, many cities harbor remnants of Valyrian architecture.</li>
+                            <li>The Dothraki, a nomadic warrior culture, roam the vast grasslands, emphasizing a strong horse culture.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Great Houses of the Seven Kingdoms Section -->
+        <section class="mb-5">
+            <h2 class="section-title">Great Houses of the Seven Kingdoms</h2>
+
+            <!-- House Stark -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">House Stark of Winterfell</h3>
+                </div>
+                <div class="card-body">
+                    <p>House Stark is the principal house of the North, ruling from their ancestral seat Winterfell. They are known for their strong sense of honor and loyalty, adherent to the motto "Winter is Coming." The Starks have deep roots in ancient traditions and are often seen as the epitome of northern values.</p>
+                    <div class="alert alert-info mt-2">
+                        <strong>Notable Members:</strong> Eddard (Ned) Stark, Catelyn Stark, Robb Stark, and Jon Snow.
+                    </div>
+                </div>
+            </div>
+
+            <!-- House Lannister -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">House Lannister of Casterly Rock</h3>
+                </div>
+                <div class="card-body">
+                    <p>House Lannister is one of the richest and most powerful families in Westeros. Their motto, "Hear Me Roar!", reflects their ambition and authority. The Lannisters are known for their cunning and strategic alliances, often using their wealth to influence the politics of the realm.</p>
+                    <div class="alert alert-info mt-2">
+                        <strong>Notable Members:</strong> Tywin Lannister, Jaime Lannister, Cersei Lannister, and Tyrion Lannister.
+                    </div>
+                </div>
+            </div>
+
+            <!-- House Baratheon -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">House Baratheon of Storm's End</h3>
+                </div>
+                <div class="card-body">
+                    <p>House Baratheon rose to power after Robert's Rebellion, claiming the Iron Throne. Known for their motto "Ours is the Fury," the Baratheons are characterized by their strength and determination. Their rule has been marked by power struggles and civil unrest.</p>
+                    <div class="alert alert-info mt-2">
+                        <strong>Notable Members:</strong> Robert Baratheon, Stannis Baratheon, Renly Baratheon, and Gendry.
+                    </div>
+                </div>
+            </div>
+
+            <!-- House Targaryen -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">House Targaryen of Dragonstone</h3>
+                </div>
+                <div class="card-body">
+                    <p>House Targaryen is a once-great house known for their dragons and their ancestral seat on Dragonstone. Their motto "Fire and Blood" reflects their fierce claim to the throne and their tumultuous history. The Targaryens' legacy is one of both grandeur and tragedy, intertwined with the fate of Westeros.</p>
+                    <div class="alert alert-info mt-2">
+                        <strong>Notable Members:</strong> Aegon Targaryen, Daenerys Targaryen, Viserys Targaryen.
+                    </div>
+                </div>
+            </div>
+
+            <!-- House Greyjoy -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h3 class="h5 mb-0">House Greyjoy of Pyke</h3>
+                </div>
+                <div class="card-body">
+                    <p>House Greyjoy rules the Iron Islands, known for their naval prowess and the motto "We Do Not Sow," emphasizing their identity as raiders and reavers. The Greyjoys value independence and the strength of their heritage, reflecting the harshness of their island home.</p>
+                    <div class="alert alert-info mt-2">
+                        <strong>Notable Members:</strong> Balon Greyjoy, Theon Greyjoy, Yara Greyjoy.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p class="mb-0">© 2023 Game of Thrones Languages. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

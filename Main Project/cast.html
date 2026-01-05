@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game of Thrones Cast</title>
+    <style>
+        :root {
+            --got-gold: #C0A064;
+            --got-dark: #1A1A1A;
+            --got-red: #8B0000;
+            --got-light: #F5F5F5;
+        }
+
+        body {
+            background-color: var(--got-dark);
+            color: var(--got-light);
+            font-family: 'Trajan Pro', 'Times New Roman', serif;
+        }
+
+        .navbar {
+            background: linear-gradient(to right, rgba(26, 26, 26, 0.95), rgba(26, 26, 26, 0.8));
+            border-bottom: 2px solid var(--got-gold);
+            padding: 10px;
+            text-align: center;
+        }
+
+        .navbar h1 {
+            color: var(--got-gold);
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        .house-header {
+            text-align: center;
+            padding: 20px 0;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--got-gold);
+        }
+
+        .house-header h2 {
+            color: var(--got-gold);
+            font-weight: bold;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .house-motto {
+            color: var(--got-gold);
+            font-weight: bold;
+            font-size: 1.2rem;
+            font-style: italic;
+            margin: 0;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        .cast-grid {
+            display: flex;
+            flex-direction: column; /* Stack items vertically */
+            align-items: center; /* Center items */
+            gap: 30px; /* Increase spacing between items */
+            padding: 20px;
+        }
+
+        .character img {
+            width: 250px; /* Set a larger width for images */
+            height: auto; /* Preserve aspect ratio */
+            border-radius: 5px;
+            border: 3px solid var(--got-gold);
+            box-shadow: 0 0 15px rgba(192, 160, 100, 0.3);
+            margin-bottom: 10px; /* Space between image and description */
+        }
+
+        .character-name {
+            color: var(--got-gold);
+            font-size: 1.3rem; /* Adjust font size */
+            font-weight: bold;
+            text-align: center; /* Center the text */
+        }
+
+        .character-description {
+            color: var(--got-light);
+            font-size: 1rem; /* Font size for description */
+            margin-top: 5px;
+            text-align: center; /* Center the text */
+            max-width: 400px; /* Set a max width for descriptions */
+        }
+        
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <h1>Game of Thrones Cast</h1>
+    </nav>
+
+    <section class="house-section">
+        <div class="house-header">
+            <h2>House Stark</h2>
+            <p class="house-motto">"Winter is Coming"</p>
+        </div>
+        <div class="cast-grid">
+            <div class="character">
+                <img src="Jon-Snow.png" alt="Kit Harington as Jon Snow">
+                <div class="character-name">Kit Harington as Jon Snow</div>
+                <div class="character-description">Kit Harington portrays Jon Snow, the honorable and courageous leader of the Night's Watch, who seeks his true identity throughout the series.</div>
+            </div>
+            <div class="character">
+                <img src="Maisie.png" alt="Maisie Williams as Arya Stark">
+                <div class="character-name">Maisie Williams as Arya Stark</div>
+                <div class="character-description">Maisie Williams brings to life Arya Stark, a fiercely independent and resourceful girl who transforms into a skilled assassin.</div>
+            </div>
+            <div class="character">
+                <img src="sophie.png" alt="Sophie Turner as Sansa Stark">
+                <div class="character-name">Sophie Turner as Sansa Stark</div>
+                <div class="character-description">Sophie Turner plays Sansa Stark, who evolves from a naive girl to a savvy political player in the game of thrones.</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="house-section">
+        <div class="house-header">
+            <h2>House Lannister</h2>
+            <p class="house-motto">"Hear Me Roar!"</p>
+        </div>
+        <div class="cast-grid">
+            <div class="character">
+                <img src="peter.png" alt="Peter Dinklage as Tyrion Lannister">
+                <div class="character-name">Peter Dinklage as Tyrion Lannister</div>
+                <div class="character-description">Peter Dinklage's Tyrion is a witty and cunning strategist with a sharp tongue, navigating the dangerous politics of Westeros.</div>
+            </div>
+            <div class="character">
+                <img src="lena.png" alt="Lena Headey as Cersei Lannister">
+                <div class="character-name">Lena Headey as Cersei Lannister</div>
+                <div class="character-description">Lena Headey plays Cersei, a fiercely protective mother who desires power at any cost, showcasing her manipulative nature.</div>
+            </div>
+            <div class="character">
+                <img src="jamie-lannister-got.png" alt="Nikolaj Coster-Waldau as Jaime Lannister">
+                <div class="character-name">Nikolaj Coster-Waldau as Jaime Lannister</div>
+                <div class="character-description">Nikolaj Coster-Waldau's Jaime is a conflicted knight struggling with his family's legacy and his own sense of honor.</div>
+            </div>
+            <div class="character">
+                <img src="charles-dance.png" alt="Charles Dance as Tywin Lannister">
+                <div class="character-name">Charles Dance as Tywin Lannister</div>
+                <div class="character-description">Charles Dance portrays the formidable Tywin, a master strategist and head of House Lannister.</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="house-section">
+        <div class="house-header">
+            <h2>House Targaryen</h2>
+            <p class="house-motto">"Fire and Blood"</p>
+        </div>
+        <div class="cast-grid">
+            <div class="character">
+                <img src="Emilia.webp" alt="Emilia Clarke as Daenerys Targaryen">
+                <div class="character-name">Emilia Clarke as Daenerys Targaryen</div>
+                <div class="character-description">Emilia Clarke brings Daenerys to life, a determined woman and last heir of the Targaryen dynasty, driven to reclaim her family's throne.</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="house-section">
+        <div class="house-header">
+            <h2>House Tyrell</h2>
+            <p class="house-motto">"Growing Strong"</p>
+        </div>
+        <div class="cast-grid">
+            <div class="character">
+                <img src="Margery.png" alt="Natalie Dormer as Margaery Tyrell">
+                <div class="character-name">Natalie Dormer as Margaery Tyrell</div>
+                <div class="character-description">Natalie Dormer plays Margaery, a shrewd and charismatic noblewoman skilled in the art of persuasion.</div>
+            </div>
+            <div class="character">
+                <img src="Olenna.png" alt="Diana Rigg as Olenna Tyrell">
+                <div class="character-name">Diana Rigg as Olenna Tyrell</div>
+                <div class="character-description">Diana Rigg portrays Olenna, known for her sharp wit and fierce loyalty to her family.</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="house-section">
+        <div class="house-header">
+            <h2>Notable Characters</h2>
+            <p class="house-motto">"Many Paths to Betrayal"</p>
+        </div>
+        <div class="cast-grid">
+            <div class="character">
+                <img src="Brienne.png" alt="Gwendoline Christie as Brienne of Tarth">
+                <div class="character-name">Gwendoline Christie as Brienne of Tarth</div>
+                <div class="character-description">Gwendoline Christie’s Brienne is a noble warrior who challenges the norms of femininity in her pursuit of honor.</div>
+            </div>
+            <div class="character">
+                <img src="hound.png" alt="Rory McCann as The Hound">
+                <div class="character-name">Rory McCann as The Hound</div>
+                <div class="character-description">Rory McCann plays Sandor Clegane, known for his brutal strength and complex moral compass.</div>
+            </div>
+            <div class="character">
+                <img src="mountain.png" alt="Hafþór Júlíus Björnsson as The Mountain">
+                <div class="character-name">Hafþór Júlíus Björnsson as The Mountain</div>
+                <div class="character-description">Hafþór Björnsson portrays Gregor Clegane, the terrifying enforcer of House Lannister, known for his sheer size and ferocity.</div>
+            </div>
+            <div class="character">
+                <img src="Petyr.png" alt="Aidan Gillen as Petyr Baelish">
+                <div class="character-name">Aidan Gillen as Petyr Baelish</div>
+                <div class="character-description">Aidan Gillen brings to life Petyr Baelish, a devious manipulator whose ambition knows no bounds.</div>
+            </div>
+            <div class="character">
+                <img src="conleth.png" alt="Conleth Hill as Varys">
+                <div class="character-name">Conleth Hill as Varys</div>
+                <div class="character-description">Conleth Hill plays Varys, the enigmatic master of whispers whose loyalty is often in question.</div>
+            </div>
+            <div class="character">
+                <img src="jason.png" alt="Jason Momoa as Khal Drogo">
+                <div class="character-name">Jason Momoa as Khal Drogo</div>
+                <div class="character-description">Jason Momoa depicts Khal Drogo, a fierce warrior and leader, whose love for Daenerys Targaryen is central to her story.</div>
+            </div>
+            <div class="character">
+                <img src="Iain.png" alt="Iain Glen as Jorah Mormont">
+                <div class="character-name">Iain Glen as Jorah Mormont</div>
+                <div class="character-description">Iain Glen plays Jorah Mormont, a loyal protector of Daenerys, navigating love and redemption in his journey.</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p style="text-align: center; color: var(--got-gold); margin: 20px 0;">© 2023 Game of Thrones Cast. All rights reserved.</p>
+
+    </footer>
+</body>
+</html>

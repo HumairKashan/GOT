@@ -1,0 +1,104 @@
+html,body{margin:0;padding:0}
+body{font: 80% arial,sans-serif;text-align:left}
+p{margin:0 10px 10px}
+a{padding:5px; text-decoration:none; color:#000000;}
+div#header{background-color:#9e8a26;}
+div#header h1{height:80px;line-height:80px;margin:0;padding-left:10px;}
+div#container{text-align:left}
+div#content p{line-height:1.4}
+div#navigation{background:#b38c21;}
+div#navigation ul{margin:15px 0; padding:0; list-style-type:none;}
+div#navigation li{margin-bottom:5px;}
+div#extra{background:#CCC8B3;}
+div#footer{background:#BFBD93;}
+div#footer p{margin:0;padding:5px 10px}
+div#container{width:700px;margin:0 auto}
+div#wrapper{float:left;width:100%}
+div#content{margin: 0 150px}
+div#navigation{float:left;width:150px;margin-left:-700px}
+div#extra{float:left;width:150px;margin-left:-150px}
+div#footer{clear:left;width:100%}
+.logo{
+    width: 150px;
+}
+
+body {
+    background-color: #1a1a1a;
+}
+.navbar {
+    background-color: #343a40;
+}
+.section-content {
+    background-color: #272727;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Updated Video Section Styles */
+.video-section {
+    padding: 4rem 0;
+    background-color: #1a1a1a;
+    width: 100%;
+}
+
+.video-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #000;
+    position: relative;
+    padding-bottom: 20%; 
+    height: 0;
+    border: 2px solid #b38c21;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.video-container:hover {
+    box-shadow: 0 0 20px rgba(179, 140, 33, 0.3);
+}
+
+.video-playlist {
+    max-width: 960px;
+    margin: 1rem auto;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 1rem;
+    border: 1px solid #b38c21;
+}
+
+/* Keep existing video-related styles */
+.video{
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Keep existing video card styles */
+.video-card {
+    margin-bottom: 2rem;
+    padding: 1rem;
+    background: rgba(26, 26, 26, 0.8);
+    border-radius: 8px;
+}
+
+.actor-name {
+    color: var(--got-gold);
+    margin-top: 1rem;
+    font-size: 1.5rem;
+}
+
+.character-name {
+    color: var(--got-light);
+    font-size: 1.1rem;
+}
+
+.video-container {
+    aspect-ratio: 16 / 9;
+}
+
